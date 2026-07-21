@@ -1,0 +1,33 @@
+Dataset Name:
+Breast Cancer Wisconsin Dataset
+
+Source:
+Scikit-Learn Built-in Dataset
+
+Type:
+Binary Classification
+
+Number of Samples:
+569
+
+Number of Features:
+30 Numerical Features
+
+Target Classes:
+0 - Malignant
+1 - Benign
+
+Description:
+The dataset contains numerical measurements computed from digitized images of fine needle aspirates (FNA) of breast masses. The objective is to classify tumors as malignant or benign based on these measurements.
+
+Dataset Loading Method:
+from sklearn.datasets import load_breast_cancer
+
+Missing Values:
+No missing values.
+
+Feature Types:
+All numerical.
+
+Target Variable:
+Diagnosis (Malignant or Benign)
