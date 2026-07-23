@@ -1,5 +1,5 @@
 - numpy
 - pandas
-- matplotplib
-- seaborn
-- scikit learn
+- matplotlib
+- scikit-learn
+- google colab
